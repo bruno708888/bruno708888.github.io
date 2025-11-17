@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Bonita - Menu</title>
+  <!-- Hoja de estilos principal: contiene tipografías, colores, layout y reglas responsive. -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>La Bonita</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="Menu.html" class="activo">Menu</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="Menu">
+      <h2>Menu</h2>
+      <!--
+        Contenedor de tarjetas de producto:
+        - .tarjetas: grid/flex contenedor
+        - .tarjeta: bloque individual con imagen, título y descripción
+      -->
+      <div class="tarjetas">
+        <!-- Tarjeta: Lomitos-->
+        <div class="tarjeta">
+          <!--
+            Imagen del producto:
+            - class .img-producto aplica tamaño fijo y object-fit: cover para recorte consistente
+            - src apunta a la carpeta proyecto_iñaki_tomi donde están las fotos reales
+            - alt proporciona texto alternativo para accesibilidad
+          -->
+          <img class="img-producto" src="img/Lomo.jpg" alt="Lomitos">
+          <h3>Lomitos</h3>
+          <p>¡Gigantes y sabrosos! Lomo tierno, pan casero y todos los ingredientes frescos que pidas.</p>
+        </div>
+        <!-- Tarjeta:   Pizzas -->
+        <div class="tarjeta">
+          <img class="img-producto" src="img/pizzassss.jpg" alt="Pizzas">
+          <h3>Pizzas</h3>
+          <p>Hechas a la piedra, con masa crujiente y quesos deliciosos. Perfectas para picar.</p>
+        </div>
+
+        <!-- Tarjeta: Hamburguesas -->
+        <div class="tarjeta">
+          <img class="img-producto" src="img/hamburguesas.jpg" alt="Hamburguesas">
+          <h3>Hamburguesas</h3>
+          <p>Carne Local, pan suave y combinaciones explosivas. El gusto que nunca falla.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 La Bonita | Nono, Córdoba.</p>
+  </footer>
+</body>
+</html>
